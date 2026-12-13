@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/BleuLlama/GameDocs/blob/master/disassemble/mspac.asm",
+  "description": "Ms. Pac-Man startup song at $9695 (melody/channel 2) and $96B6 (bass/channel 1), decoded using $2D72 and $3BB8. Nominal 60 Hz.",
+  "frequency_base": [0,87,92,97,103,109,116,123,130,138,146,154,163,173,184,195],
+  "tracks": [
+    {"voice": 0, "frequency_shift": 6, "control": 17, "notes": "41 43 45 86 8a 88 8b 6a 6b 71 6a 88 8b 6a 6b 71 6a 6b 71 73 75 96 95 96"},
+    {"voice": 1, "frequency_shift": 3, "control": 65, "notes": "50 70 86 90 81 90 86 90 68 6a 6b 68 6a 68 66 6a 68 66 65 68 86 81 86"}
+  ]
+}
